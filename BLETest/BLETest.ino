@@ -7,6 +7,7 @@
 #define CHAR_ID "19b10001-e8f2-537e-4f6c-d104768a1214"
 
 #define CLK_PIN 25 
+
 #define DT_PIN  26 
 
 BLEServer *server = NULL;
